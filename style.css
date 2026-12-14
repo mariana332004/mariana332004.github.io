@@ -1,0 +1,109 @@
+
+/* 
+
+title
+description
+your name, date
+
+additional comments
+
+*/
+
+body {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  background-color: #f3f3f3;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+
+/*==========content============== */
+main {
+  padding: 40px;
+}
+h1 {
+  font-size: 64px;
+}
+
+h2 {
+  font-size: 50px;
+}
+
+/*==========navigation============== */
+nav {
+  background-color: #eeababb6;
+  padding: 10px 0;
+  
+  /*flexible box layout see: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout */
+  display: flex;
+  
+  /*  align items along the main axis of a flex container */
+  /* see https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content */
+  justify-content: right;
+  
+  /*define the spacing between rows and columns in layout models */
+  /* see https://developer.mozilla.org/en-US/docs/Web/CSS/gap*/
+  gap: 10px;
+}
+
+/* default navigation */
+nav a {
+  background-color: #fc4845;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+
+}
+
+nav a:hover {
+  background-color: #FAA1A1;
+}
+
+nav a.active {
+  background-color: #441212;
+}
+
+h3 {
+  font-size: 36px;
+}
+
+p {
+  font-size: 20px;
+}
+.projects-section {
+    background: #7c2370;
+}
+
+.projects-container {
+    display: grid;
+    gap: 35px;
+    margin-top: 20px;
+  
+}
+
+.project-card {
+    padding: 35px 20px;
+    border-radius: 50px;
+    transition: 0.3s;
+    align-items:  center;
+
+}
+.pink-card {
+  background-color: pink;
+}
+
+.blue-card {
+  background-color: lightblue;
+}
+.purple-card {
+  background-color: lavender;
+}
+.green-card {
+  background-color: lightgreen;
+}
